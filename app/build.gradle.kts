@@ -12,7 +12,7 @@ android {
 
     defaultConfig {
         applicationId = "com.opengps.altlocationservices"
-        minSdk = 33
+        minSdk = 30
         targetSdk = 35
         versionCode = 2
         versionName = "1.1"
