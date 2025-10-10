@@ -336,15 +336,15 @@ fun setMock(location: LocationValue, ctx: Context): Boolean {
 
     lm.addTestProvider(
         LocationManager.NETWORK_PROVIDER,
+        true,
         false,
-        false,
-        false,
+        true,
         false,
         true,
         true,
         true,
-        ProviderProperties.POWER_USAGE_HIGH,
-        ProviderProperties.ACCURACY_FINE
+        ProviderProperties.POWER_USAGE_LOW,
+        ProviderProperties.ACCURACY_COARSE
     )
     lm.setTestProviderEnabled(LocationManager.NETWORK_PROVIDER, true)
 
